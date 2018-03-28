@@ -1,12 +1,39 @@
 # EasyNote Component Hierarchy
-## General
+## Root
 + `App`
   + `NavBar`
   + `MainPage`
+    + `SessionForm`
   + `Footer`
 
-## Session Form
+## SessionForm
 + `SessionFormContainer`
-  + `SessionForm`
+  + `SessionForm` (login form)
+
+## General (after login)
++ `App`
+  + `NavSideBar`
+  + `PopOutSideBar`
+    + `NotesContainer`
+    + `NotebooksContainer`
+    + `TagsContainer`
+  + `RichTextEditorContainer`
+
+## Notes
+  + `NotesContainer`
+    + list of `Notes`
+
+## Notebooks
+  + `NotebooksContainer`
+    + list of `Notebooks`
+
+## Tags
+  + `tagsContainer`
+    + list of `tags`
+
+## Rich-text editing
+  + `RichTextEditorContainer`
+    + `textArea`
+
 
 
