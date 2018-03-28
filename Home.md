@@ -1,5 +1,5 @@
 Welcome to the EasyNote wiki!
-# EasyNote Proposal
+## EasyNote Proposal
 
 [EasyNote Heroku]() (this link is not working yet)
 
