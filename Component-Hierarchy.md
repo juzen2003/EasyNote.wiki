@@ -1,5 +1,5 @@
 # EasyNote Component Hierarchy
-## Root
+## Root 
 + `App`
   + `NavBar`
   + `MainPage`
