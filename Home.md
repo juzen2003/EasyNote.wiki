@@ -7,4 +7,4 @@ Welcome to the EasyNote wiki!
 * Database Schema
 * Routes
 * Sample State
-* [Component Hierarchy with Wireframes]()
+* [Component Hierarchy with Wireframes](https://github.com/juzen2003/EasyNote/wiki/Component-Hierarchy)
