@@ -3,8 +3,8 @@ Welcome to the EasyNote wiki!
 
 [EasyNote Heroku]() (this link is not working yet)
 
-* MVP List
-* Database Schema
-* Routes
-* Sample State
+* [MVP List](https://github.com/juzen2003/EasyNote/wiki/MVP-List)
+* [Database Schema](https://github.com/juzen2003/EasyNote/wiki/Database-Schema)
+* [Routes](https://github.com/juzen2003/EasyNote/wiki/Routes)
+* [Sample State](https://github.com/juzen2003/EasyNote/wiki/Sample-State)
 * [Component Hierarchy with Wireframes](https://github.com/juzen2003/EasyNote/wiki/Component-Hierarchy)
