@@ -14,20 +14,23 @@
         id: 1
         title: "Coding Note - W7D4",
         body: "Redux is so fun",
-        tagsId: [1]
+        tagsId: [1],
+        notebookId: 1
       }
     },
     notebooks: {
       1: {
         id: 1,
         title: "Coding Journal",
-        notesId: [1] 
+        notesId: [1],
+        userId: 1
       }
     },
     tags: {
       1: {
         id: 1,
-        title: "CodeIsLife"
+        title: "CodeIsLife",
+        noteId: 1
       }
     }
   },
