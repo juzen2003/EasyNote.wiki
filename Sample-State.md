@@ -5,7 +5,8 @@
     users: {
       1: {
         id: 1,
-        username: "demobot"
+        username: "demobot",
+        notebooksId: [1]
       }
     },
     notes: {
