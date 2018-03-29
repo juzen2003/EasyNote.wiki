@@ -40,7 +40,7 @@
   },
   session: {
     id: 57,
-    username: "dummy_name",
+    username: "iAmNotBot",
   }
 }
 ```
