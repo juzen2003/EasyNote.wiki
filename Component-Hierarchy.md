@@ -1,5 +1,5 @@
 # EasyNote Component Hierarchy
-## Root 
+## Root
 + `App`
   + `NavBar`
   + `MainPage`
@@ -9,6 +9,8 @@
 ## SessionForm
 + `SessionFormContainer`
   + `SessionForm` (login form)
+
+[[/images/SessionForm_HomePage.xml|Home Page]]
 
 ## General (after login)
 + `App`
@@ -34,6 +36,3 @@
 ## Rich-text editing
   + `RichTextEditorContainer`
     + `textArea`
-
-
-
