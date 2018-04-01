@@ -10,7 +10,7 @@
 + `SessionFormContainer`
   + `SessionForm` (login form)
 
-[[/images/SessionForm_HomePage.xml|Home Page]]
+[[/images/HomePage.png|Home Page]]
 
 ## General (after login)
 + `App`
