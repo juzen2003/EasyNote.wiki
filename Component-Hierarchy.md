@@ -10,7 +10,7 @@
 + `SessionFormContainer`
   + `SessionForm` (login form)
 
-[[/images/HomePage.png|Home Page]]
+[[/images/Homepage.png|Home Page]]
 
 ## General (after login)
 + `App`
