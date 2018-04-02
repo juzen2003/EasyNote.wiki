@@ -8,8 +8,8 @@ password_digest | string    | not null
 session_token   | string    | not null, indexed, unique
 created_at      | datetime  | not null
 updated_at      | datetime  | not null
++ user has_many notes
 + user has_many notebooks
-+ user has_many notes through notebooks
 
 ## notes
 column name     | data type | details
@@ -17,11 +17,13 @@ column name     | data type | details
 id              | integer   | not null, primary key
 title           | string    | not null, indexed, unique
 body            | string    | not null
+user_id         | integer   | not null, indexed, foreign key
 notebook_id     | integer   | not null, indexed, foreign key
 created_at      | datetime  | not null
 updated_at      | datetime  | not null
++ note belongs_to user
 + note belongs_to notebook
-+ note has_many tags
++ note has_many taggings
 
 ## notebooks
 column name     | data type | details
@@ -38,8 +40,18 @@ updated_at      | datetime  | not null
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-title           | string    | not null
+name            | string    | not null
+created_at      | datetime  | not null
+updated_at      | datetime  | not null
++ tags has_many taggings
+
+## taggings
+column name     | data type | details
+----------------|-----------|-----------------------
+id              | integer   | not null, primary key
+tag_id          | integer   | not null, indexed, foreign key
 note_id         | integer   | not null, indexed, foreign key
 created_at      | datetime  | not null
 updated_at      | datetime  | not null
-+ tag belongs_to note
++ taggings belongs_to tag
++ taggings belongs_to note

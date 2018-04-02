@@ -14,22 +14,24 @@
 + `App`
   + `NavSideBar`
   + `PopOutSideBar`
-    + `NotesContainer`
-    + `NotebooksContainer`
+    + `NotesIndexContainer`
+    + `NotebooksIndexContainer`
     + `TagsContainer`
   + `RichTextEditorContainer`
 
 ## Notes
-  + `NotesContainer`
-    + list of `Notes`
+  + `NotesIndexContainer`
+    + `NotesIndex`
+    + `NotesIndexItem` (single note)
 
 ## Notebooks
-  + `NotebooksContainer`
-    + list of `Notebooks`
+  + `NotebooksIndexContainer`
+    + `NotebooksIndex`
+    + `NotebooksIndexItem` (single notebook)
 
 ## Tags
   + `tagsContainer`
-    + list of `tags`
+    + `tagsList`
 
 ## Rich-text editing
   + `RichTextEditorContainer`
