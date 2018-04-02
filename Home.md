@@ -7,4 +7,5 @@ Welcome to the EasyNote wiki!
 * [Database Schema](https://github.com/juzen2003/EasyNote/wiki/Database-Schema)
 * [Routes](https://github.com/juzen2003/EasyNote/wiki/Routes)
 * [Sample State](https://github.com/juzen2003/EasyNote/wiki/Sample-State)
-* [Component Hierarchy with Wireframes](https://github.com/juzen2003/EasyNote/wiki/Component-Hierarchy)
+* [Component Hierarchy ](https://github.com/juzen2003/EasyNote/wiki/Component-Hierarchy)
+* [Wireframes](https://github.com/juzen2003/EasyNote/wiki/Wireframes)
