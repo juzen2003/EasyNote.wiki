@@ -5,8 +5,7 @@
     users: {
       1: {
         id: 1,
-        username: "demobot",
-        // notebooksId: [1]
+        username: "demobot"
       }
     },
     notes: {
@@ -14,7 +13,6 @@
         id: 1
         title: "Coding Note - W7D4",
         body: "Redux is so fun",
-        // tagsId: [1],
         notebookId: 1,
         userId: 1
       }
@@ -23,7 +21,6 @@
       1: {
         id: 1,
         title: "Coding Journal",
-        // notesId: [1],
         userId: 1
       }
     },
